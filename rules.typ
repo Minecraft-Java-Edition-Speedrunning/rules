@@ -580,6 +580,12 @@ A.10.8) Chunkmap freezing is not allowed. Chunkmap freezing consists of using OB
 
 == A.11: External Resource Rules
 A.11.1) The player and external programs may read from the statistics and advancement files.\
+- A.11.1.a) Exception: The player and external programs must not use the statistics or advancement files for the purposes of tracking items relevant to the any% segment of a run, with the intent of using that information during the any% segment of a run in any category.
+- #formatNote[A.11.1.a.note) Examples of allowed use of statistics and advancement files include:
+  - \- PaceMan tracking and including blaze rod and ender pearl item counts, since this information isn't intended for players to use.
+  - \- AATool tracking and displaying various item count estimates, since the items it tracks aren't relevant to the any% segment of a run.
+  Examples of disallowed use of statistics and advancement files include:
+  - \- A custom tool tracking and displaying ender pearl item count intended to be used during a run to assist in knowing when to leave the bastion.]
 A.11.2) Four-function calculators may be used during a run.\
 A.11.3) Any physical reference sheet may be used.
 - A.11.3.a) Example: Physically printed out sheets of paper
