@@ -1,4 +1,8 @@
-#let version = "v8"
+#let version = "v9"
+
+#set document(
+    title: "Minecraft: Java Edition Speedrunning Rules " + version
+)
 
 #set page(
   paper: "us-letter", 
